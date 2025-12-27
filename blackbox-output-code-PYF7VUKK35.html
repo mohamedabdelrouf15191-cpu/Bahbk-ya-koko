@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Love You Remas</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff69b4, #ffb6c1); /* خلفية وردية متدرجة */
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        p {
+            font-size: 1.5em;
+            max-width: 600px;
+            line-height: 1.6;
+            margin: 20px auto;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        .heart {
+            font-size: 4em;
+            color: #ff1493;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        iframe {
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        /* صفحة تسجيل الدخول */
+        #login {
+            display: block;
+        }
+        #content {
+            display: none;
+        }
+        input {
+            padding: 10px;
+            font-size: 1em;
+            border: none;
+            border-radius: 5px;
+            margin: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1em;
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        button:hover {
+            background-color: #ff1493;
+        }
+    </style>
+</head>
+<body>
+    <div id="login">
+        <h1>أدخل كلمة المرور للدخول</h1>
+        <input type="password" id="password" placeholder="كلمة المرور">
+        <button onclick="checkPassword()">دخول</button>
+    </div>
+    
+    <div id="content">
+        <div class="heart">❤️</div>
+        <h1>بحبك أوي يا ريماس</h1>
+        <p>بحبك فشخ والله حقك عليا لو بزعلك او بدايقك سعات ببقى عصبي كتير عارف بس واثق انك هتستحملني عشان انتي اجدع واجمل واذكي بنت عرفتها بجد انا بعشقك اوي يكوكو ربنا يخليكي ليا 💖</p>
+        <p>هذا الموقع الخاص بك، يا حبيبتي. استمتعي بالأغنية! 😘</p>
+        
+        <!-- Embed لأغنية عمرو دياب "يوم ما اتقابلنا" من YouTube -->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID_HERE?autoplay=1&loop=1&playlist=VIDEO_ID_HERE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <!-- ملاحظة: استبدل VIDEO_ID_HERE بمعرف الفيديو الحقيقي. مثال: لفيديو "يوم ما اتقابلنا"، ابحث عنه على YouTube وخذ الـ ID من الرابط (مثل: dQw4w9WgXcQ). -->
+    </div>
+
+    <script>
+        function checkPassword() {
+            var pass = document.getElementById('password').value;
+            if (pass === '092711') {
+                document.getElementById('login').style.display = 'none';
+                document.getElementById('content').style.display = 'block';
+            } else {
+                alert('كلمة مرور خاطئة! جرب مرة أخرى.');
+            }
+        }
+    </script>
+</body>
+</html>
